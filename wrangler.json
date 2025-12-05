@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "8e0d619e-1195-4b0e-8929-657ba8bfacd6",
+			"database_name": "locati"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
